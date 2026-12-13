@@ -1,11 +1,14 @@
 <div align="center">
 
-<img src="lockup.svg" alt="Dravcore" width="380" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="lockup.svg" />
+  <img src="lockup-petrol.svg" alt="Dravcore" width="380" />
+</picture>
 
 **Akan çekirdek.**
 
-<a href="https://dravcore.com"><img src="https://img.shields.io/badge/dravcore.com-0A1517?style=flat-square" alt="dravcore.com" /></a>
-<a href="mailto:info@dravcore.com"><img src="https://img.shields.io/badge/info%40dravcore.com-0A1517?style=flat-square" alt="info@dravcore.com" /></a>
+<a href="https://dravcore.com"><img src="https://img.shields.io/badge/dravcore.com-0A2A2E?style=flat-square" alt="dravcore.com" /></a>
+<a href="mailto:info@dravcore.com"><img src="https://img.shields.io/badge/info%40dravcore.com-0A2A2E?style=flat-square" alt="info@dravcore.com" /></a>
 
 [English](#english)
 
@@ -36,10 +39,10 @@ Bir işin Dravcore işi olup olmadığının testi tek sorudur: *bu sistemin çe
 
 ## Şu an akışta ne var
 
-- **Dravcore Virtualization** — Go ve QEMU tabanlı sanallaştırma platformu; kendi sunucunda çalışan hesaplama altyapısı.
-- **Wikonya** — Konya'daki üniversite öğrencileri için kolektif bilgi platformu.
-- **MindCore** — API ve veri katmanıyla uçtan uca bir mobil ürün.
-- **dravcore.com** — iki dilli kurumsal site.
+- **Dravcore Virtualization:** Go ve QEMU tabanlı sanallaştırma platformu; kendi sunucunda çalışan hesaplama altyapısı.
+- **Wikonya:** Konya'daki üniversite öğrencileri için kolektif bilgi platformu.
+- **MindCore:** API ve veri katmanıyla uçtan uca bir mobil ürün.
+- **dravcore.com:** iki dilli kurumsal site.
 
 ## İletişim
 
@@ -52,7 +55,7 @@ Bir işin Dravcore işi olup olmadığının testi tek sorudur: *bu sistemin çe
 
 ## Who we are
 
-Dravcore is a software studio that builds systems on a solid core architecture — software that changes shape as needs change. We work like water: we don't fight obstacles, we flow around them; we take the shape of every vessel without forgetting what we are.
+Dravcore is a software studio that builds systems on a solid core architecture: software that changes shape as needs change. We work like water: we don't fight obstacles, we flow around them; we take the shape of every vessel without forgetting what we are.
 
 ## What we do
 
@@ -73,10 +76,10 @@ The test of whether something is Dravcore work is a single question: *does the c
 
 ## What's in the flow right now
 
-- **Dravcore Virtualization** — a Go and QEMU based virtualization platform for self-hosted compute.
-- **Wikonya** — a collective knowledge platform for university students in Konya.
-- **MindCore** — an end-to-end mobile product with its own API and data layer.
-- **dravcore.com** — our bilingual corporate site.
+- **Dravcore Virtualization:** a Go and QEMU based virtualization platform for self-hosted compute.
+- **Wikonya:** a collective knowledge platform for university students in Konya.
+- **MindCore:** an end-to-end mobile product with its own API and data layer.
+- **dravcore.com:** our bilingual corporate site.
 
 ## Contact
 
@@ -87,6 +90,6 @@ The test of whether something is Dravcore work is a single question: *does the c
 
 <div align="center">
 
-*Dravcore — the flowing core.*
+*Dravcore | The Flowing Core*
 
 </div>

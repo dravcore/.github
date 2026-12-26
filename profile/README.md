@@ -37,6 +37,8 @@ Dravcore bir yazılım stüdyosudur. Önce çekirdeği kurarız: mimari, kalite 
 ## Ürünlerimiz
 
 - **Dravcore Mail:** kendi alan adıyla e-posta kullanan şirketler için tarayıcıda çalışan posta istemcisi ve yönetim paneli.
+- **Stack Cargo:** yükün araca nasıl yerleşeceğini hesaplayan ve 3B gösteren yük planlama uygulaması.
+- **İkonia:** Konya'yı arabayla gezdiren, tarayıcıda çalışan 3B dünya.
 - **[Kurul](https://github.com/dravcore/kurul):** kendi sunucunuzda çalışan, açık kaynak (AGPL-3.0) Kanban proje yönetimi aracı.
 
 ---
@@ -66,4 +68,6 @@ Dravcore is a software studio. We build the core first: architecture, quality st
 ## Our products
 
 - **Dravcore Mail:** a browser-based mail client and admin panel for companies that use email on their own domain.
+- **Stack Cargo:** load planning that works out how cargo fits a vehicle and shows it in 3D.
+- **İkonia:** a 3D world in the browser for exploring Konya by car.
 - **[Kurul](https://github.com/dravcore/kurul):** a self-hosted, open-source (AGPL-3.0) Kanban project management tool.
